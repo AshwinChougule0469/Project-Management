@@ -1,5 +1,5 @@
 # Project-Management
-# managing project using Github
-Name-Ashwin ratnadeep chougule
-PRN-23UAD011
-CLG-Dkte
+## managing project using Github
+###Name-Ashwin ratnadeep chougule
+###PRN-23UAD011
+###CLG-Dkte
