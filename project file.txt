@@ -1,0 +1,8 @@
+Project Name: Managing a Project Using GitHub
+
+1. Create GitHub Repository.
+2. Create Project Board.
+3. Create Issues.
+4. Assign Tasks.
+5. Track Project Progress.
+6. Complete Project.
